@@ -1,4 +1,7 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Olivier Boukli (U-Ack-It)
+# SPDX-License-Identifier: LicenseRef-UAckIt-All-Rights-Reserved
+# All rights reserved. For reading and evaluation only: see LICENSE.
 # install.sh — run the relay as a background systemd timer (every 10 minutes).
 #   bash install.sh
 set -euo pipefail

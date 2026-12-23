@@ -1,8 +1,8 @@
-# Build Log: from Second Brain to CHANCO
+# Build Log: from Second Brain to IC1
 
 A beginner-friendly retrospective on building a local-first AI assistant and a personal RAG database on Linux. Each stage covers **what** I built, **how** I built it, the **bug** that got in the way, and the **lesson** that fixed it.
 
-[← Back to CHANCO overview](CHANCO.md)
+[← Back to the IC1 overview](IC1.md)
 
 ---
 
@@ -48,7 +48,7 @@ A beginner-friendly retrospective on building a local-first AI assistant and a p
   2. Run the ingestion step first, so the collection exists.
   3. Update the code to match the current Qdrant client API.
 
-## 5. CHANCO: from script to AI operating system
+## 5. IC1 (then called CHANCO): from script to AI operating system
 
 The last stage moved everything from a terminal script to a full local-first system: a glassmorphic web dashboard on top of a Python FastAPI backend. It added the voice loop (Whisper in, Edge-TTS out), the Gmail Secretary that drafts replies for me to review, and two background workers: the Shadow Agent for web research and translation, and the Governor to block hallucinations and data loops.
 

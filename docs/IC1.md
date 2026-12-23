@@ -1,8 +1,8 @@
-# CHANCO — Second Brain
+# IC1 (Intelligent Computer One): my AI second brain
 
 **A local-first AI assistant for Linux: a voice loop, document capture, an email drafting assistant, and a personal RAG memory.**
 
-> This page documents CHANCO's architecture and build process. CHANCO's source code is not published; the code in this repository is the separate Two-Brain Relay project ([main README](../README.md)).
+> This page documents the first version of IC1, then called CHANCO, and how it was built. IC1's source code is not published; the code in this repository is the separate Two-Brain Relay project ([main README](../README.md)).
 
 ---
 
@@ -16,8 +16,6 @@
 - **Background agents:**
   - **Shadow Agent:** searches and translates the web, including foreign-language sources.
   - **Governor:** guards against hallucinations and runaway data loops.
-
-## Architecture
 
 ## Tech stack
 
